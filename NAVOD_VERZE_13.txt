@@ -1,0 +1,1 @@
+Verze 13.0: automatická aktualizace všech tří počítadel mazání při překreslení historie, včetně načtení z cloudu a uložení porovnání paliv. Před nasazením exportuj JSON na všech zařízeních. Nahraď index.html, manifest.json a sw.js na GitHubu. Klíče místních dat, cloudových metadat a formát zálohy zůstávají stejné.
