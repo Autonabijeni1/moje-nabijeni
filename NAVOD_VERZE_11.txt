@@ -1,0 +1,11 @@
+MOJE NABÍJENÍ 11.0
+
+Před aktualizací stáhni zálohu JSON a uschovej ZIP verze 10.0.
+Nahraj index.html, manifest.json, sw.js a obě ikony do stejného repozitáře GitHub Pages.
+Otevři aplikaci znovu a ověř verzi 11.0. Pokud je třeba, zavři a znovu otevři ikonu.
+Zadej název vozidla; později jej lze změnit v Nastavení a uložit.
+Při existujícím účtu nejprve obnov cloud, potom ulož název, aby se synchronizoval.
+Klíče místního úložiště, formát záloh a databáze zůstávají stejné. SQL není nutné znovu spouštět.
+Nový uživatel na vlastním zařízení: registrace vlastním e-mailem, potvrzení e-mailu, přihlášení, propojení cloudu. Nastav vlastní kapacitu, cenu, ztráty a výkon.
+Na sdíleném zařízení nepřipojuj jiný účet s cizí místní historií. Prázdný cloud přebírá místní data.
+Neprováděj současné úpravy na více zařízeních; cloud ukládá celý stav.

@@ -1,0 +1,1 @@
+Verze 12: před nasazením exportuj JSON na všech zařízeních. Při konfliktu se automatický zápis zastaví. Nepoužívej současně starší verze. Testuj nejprve se zkušebními daty.
