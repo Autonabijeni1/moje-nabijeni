@@ -1,0 +1,1 @@
+Verze 13.1: změna názvu a odstranění čísla verze z hlavičky. Nahraj soubory do stejného GitHub repozitáře. Datové klíče, formát záloh a logika synchronizace zůstávají stejné.
